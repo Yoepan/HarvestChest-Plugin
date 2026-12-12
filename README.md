@@ -7,7 +7,7 @@ HarvestChest adds a craftable chest that collects nearby item drops as you farm,
 | Paper version | Java |
 | --- | --- |
 | 1.21.11 | 21 |
-| 26.1.2, 26.2, and 26.3 | 25 |
+| 26.1.2, 26.2, and 26.3+ | 25 |
 
 Paper 26.1.1 was checked on an alpha build only. No additional plugins are needed for the default item-based upgrades. For upgrades paid with in-game money, use **Vault** and a **Vault-compatible economy plugin**.
 
